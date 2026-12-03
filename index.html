@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript DOM Interaction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">JAVASCRIPT • DOM MANIPULATION</p>
+      <h1 id="greeting">Hello</h1>
+      <p class="subtitle">Choose a colour, enter your name, and make this page yours.</p>
+    </header>
+
+    <section class="color-section" aria-labelledby="color-title">
+      <h2 id="color-title">Explore the colours</h2>
+      <p class="section-help">Click any box to change its background to the colour shown.</p>
+      <div class="color-grid">
+        <button class="color-box red" type="button" data-color="red">Red</button>
+        <button class="color-box blue" type="button" data-color="blue">Blue</button>
+        <button class="color-box green" type="button" data-color="green">Green</button>
+        <button class="color-box yellow" type="button" data-color="yellow">Yellow</button>
+      </div>
+    </section>
+
+    <section class="name-section" aria-labelledby="name-title">
+      <h2 id="name-title">Say hello!</h2>
+      <p class="section-help">Enter your name below and click the button.</p>
+      <form id="greetingForm">
+        <label for="nameInput">Your name</label>
+        <div class="form-row">
+          <input id="nameInput" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+          <button class="greet-button" type="submit">Greet Me <span aria-hidden="true">→</span></button>
+        </div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <footer>Made with HTML, CSS &amp; JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
